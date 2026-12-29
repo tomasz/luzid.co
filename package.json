@@ -14,10 +14,10 @@
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "1.62.3",
-    "@playwright/test": "1.63.0",
-    "harfbuzzjs": "1.6.2",
-    "vite-plus": "1.0.0",
-    "wrangler": "4.145.0"
+    "@playwright/test": "1.66.1",
+    "harfbuzzjs": "1.6.4",
+    "vite-plus": "1.11.1",
+    "wrangler": "4.177.0"
   },
   "devEngines": {
     "packageManager": {
